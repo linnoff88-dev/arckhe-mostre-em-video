@@ -1,6 +1,6 @@
 # Muéstralo en video · Deja de explicarle todo por escrito a la IA
 
-[![Muéstralo en video: graba la pantalla, explica lo que pasa mientras grabas y dale a la IA un pedido con límites](guia/assets/banner-es.jpg)](https://inematds.github.io/mostre-em-video/guia/es/)
+[![Muéstralo en video: graba la pantalla, explica lo que pasa mientras grabas y dale a la IA un pedido con límites](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mostre-em-video/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,9 +12,9 @@ Un kit gratis para quienes pierden tiempo explicándole errores por escrito a la
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso, sin tecnicismos): **https://inematds.github.io/mostre-em-video/guia/es/**
+Guía completa (página de presentación y paso a paso, sin tecnicismos): **https://linnoff88-dev.github.io/arckhe-mostre-em-video/guia/es/**
 
-Arma tu pedido con límites en el navegador: https://inematds.github.io/mostre-em-video/kit/
+Arma tu pedido con límites en el navegador: https://linnoff88-dev.github.io/arckhe-mostre-em-video/kit/
 
 ## Empieza pegando este pedido en tu IA (junto con el video)
 
@@ -39,18 +39,18 @@ Si la IA va a hacer algún cambio, usa el pedido con límites ([`kit/pedido-com-
 
 ## ¿Solo quieres usarlo sin instalar nada?
 
-Abre la herramienta: https://inematds.github.io/mostre-em-video/kit/. Todo funciona en el navegador y no se envía nada.
+Abre la herramienta: https://linnoff88-dev.github.io/arckhe-mostre-em-video/kit/. Todo funciona en el navegador y no se envía nada.
 
 ## ¿Dónde lo descargo?
 
-El kit consta de archivos de texto y una página, así que no necesitas un instalador. El repositorio está en https://github.com/inematds/mostre-em-video
+El kit consta de archivos de texto y una página, así que no necesitas un instalador. El repositorio está en https://github.com/linnoff88-dev/arckhe-mostre-em-video
 
 ## Límites
 
 - Algunas IA aceptan videos con sonido. Comprueba si la tuya lo permite antes de grabar.
 - Cuando le falta información, la IA puede responder con seguridad aunque esté adivinando. OpenAI advierte de esto sobre Astra. Por eso el pedido le exige indicar qué vio, en qué segundo y qué no logró ver bien.
 - El pedido con límites funciona como una instrucción. Trabaja siempre en una copia. En algunas pruebas, Astra pasó por alto los avisos e hizo más de lo que la persona le pidió.
-- Las cifras de Astra que cita la guía vienen del video de INEMA; INEMA no las reprodujo (costo por tarea, índice general y límite de uso). Astra es de pago y sus resultados varían según la medida. En un índice general, Claude Fable 5.2 le lleva menos de un punto de ventaja.
+- Las cifras de Astra que cita la guía vienen del video de ARCKHÉ AI; ARCKHÉ AI no las reprodujo (costo por tarea, índice general y límite de uso). Astra es de pago y sus resultados varían según la medida. En un índice general, Claude Fable 5.2 le lleva menos de un punto de ventaja.
 
 ---
 
@@ -59,7 +59,7 @@ El kit consta de archivos de texto y una página, así que no necesitas un insta
 Necesitas un navegador. Para ejecutar las pruebas, necesitas Node.js 16 o una versión posterior. Funciona sin conexión a internet y sin clave de API.
 
 ```sh
-git clone https://github.com/inematds/mostre-em-video.git
+git clone https://github.com/linnoff88-dev/arckhe-mostre-em-video.git
 cd mostre-em-video
 node kit/teste.js                       # 6 casos do montador
 python3 -m http.server 8092 --bind 127.0.0.1
@@ -92,7 +92,7 @@ python3 -m http.server 8092 --bind 127.0.0.1
 | 2 | Decidir si se incorpora a un proyecto existente o se crea uno nuevo | `projeto "<assunto>"` → `projeto/decisao.md` | 🤖 `claude -p` |
 | 3 | Escribir y probar el kit | `node kit/teste.js` | 🤖 `claude -p` |
 | 4 | Crear la portada, los banners y las fotos | `gerar-capa.cjs`, `gerar-banner.sh` (Codex `image_gen`) | 🤖 `claude -p` |
-| 5 | Preparar la guía en PT y las traducciones EN/ES | `novo-guia.py mostre-em-video --monta` / `--idiomas` (`inema-traduz`) | 🤖 `claude -p` |
+| 5 | Preparar la guía en PT y las traducciones EN/ES | `novo-guia.py mostre-em-video --monta` / `--idiomas` (`arckhe-traduz`) | 🤖 `claude -p` |
 | 6 | Aplicar el control previo y hacer la revisión independiente | `pronto-para-revisar.py`, revisión mediante `claude -p` | 🤖 `claude -p` |
 | 7 | Publicar | `git push` → GitHub Pages (Actions) | 🤖 `claude -p` |
 | 8 | Vincular el video en la guía | `guia_videos.py vincular <url> mostre-em-video --tipo explicativo` | 🤖 / ⚙️ tarea programada |
@@ -103,4 +103,4 @@ Construir desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md).
 
 ---
 
-INEMA.CLUB · contenido abierto y gratuito · https://inema.club
+ARCKHÉ AI · contenido abierto y gratuito · https://arckhe

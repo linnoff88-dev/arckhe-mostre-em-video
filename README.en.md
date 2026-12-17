@@ -1,6 +1,6 @@
 # Show It on Video · Stop explaining everything to AI in writing
 
-[![Show It on Video: record your screen, talk through it, and give AI a prompt with clear limits](guia/assets/banner-en.jpg)](https://inematds.github.io/mostre-em-video/guia/en/)
+[![Show It on Video: record your screen, talk through it, and give AI a prompt with clear limits](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mostre-em-video/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,9 +12,9 @@ A free kit for anyone who spends too much time explaining errors to AI in writin
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions, with no technical setup): **https://inematds.github.io/mostre-em-video/guia/en/**
+Full guide (landing page and step-by-step instructions, with no technical setup): **https://linnoff88-dev.github.io/arckhe-mostre-em-video/guia/en/**
 
-Build a prompt with clear limits in your browser: https://inematds.github.io/mostre-em-video/kit/
+Build a prompt with clear limits in your browser: https://linnoff88-dev.github.io/arckhe-mostre-em-video/kit/
 
 ## Start by pasting this prompt into your AI (along with the video)
 
@@ -39,18 +39,18 @@ If the AI will be making changes, use a prompt with clear limits ([`kit/pedido-c
 
 ## Want to use it without installing anything?
 
-Open the prompt builder at https://inematds.github.io/mostre-em-video/kit/ — everything runs in your browser and no data is sent.
+Open the prompt builder at https://linnoff88-dev.github.io/arckhe-mostre-em-video/kit/ — everything runs in your browser and no data is sent.
 
 ## Where can I download it?
 
-There’s no installer. The kit consists of text files and a web page. The repository is https://github.com/inematds/mostre-em-video
+There’s no installer. The kit consists of text files and a web page. The repository is https://github.com/linnoff88-dev/arckhe-mostre-em-video
 
 ## Limitations
 
 - Some AIs don’t accept video with sound. Check yours before recording.
 - The AI can guess confidently when it’s unsure, as OpenAI warns about Astra. The prompt asks it to report what it saw, with timestamps, and say what it couldn’t see clearly.
 - A prompt can state your limits, so always work on a copy. In some tests, Astra ignored warnings and went beyond what the person asked for.
-- The Astra figures cited in the guide come from the INEMA video; INEMA did not reproduce them (cost per task, overall benchmark score, usage limit). Astra costs money and trails Claude Fable 5.2 by less than a point on one overall benchmark.
+- The Astra figures cited in the guide come from the ARCKHÉ AI video; ARCKHÉ AI did not reproduce them (cost per task, overall benchmark score, usage limit). Astra costs money and trails Claude Fable 5.2 by less than a point on one overall benchmark.
 
 ---
 
@@ -59,7 +59,7 @@ There’s no installer. The kit consists of text files and a web page. The repos
 All you need is a browser. Running the tests requires Node.js 16 or later. The kit runs without an API key or internet access.
 
 ```sh
-git clone https://github.com/inematds/mostre-em-video.git
+git clone https://github.com/linnoff88-dev/arckhe-mostre-em-video.git
 cd mostre-em-video
 node kit/teste.js                       # 6 casos do montador
 python3 -m http.server 8092 --bind 127.0.0.1
@@ -92,7 +92,7 @@ python3 -m http.server 8092 --bind 127.0.0.1
 | 2 | Decide whether to add it to an existing project or start a new one | `projeto "<assunto>"` → `projeto/decisao.md` | 🤖 `claude -p` |
 | 3 | Write and test the kit | `node kit/teste.js` | 🤖 `claude -p` |
 | 4 | Create the cover, banners, and photos | `gerar-capa.cjs`, `gerar-banner.sh` (Codex `image_gen`) | 🤖 `claude -p` |
-| 5 | Create the PT guide and EN/ES translations | `novo-guia.py mostre-em-video --monta` / `--idiomas` (`inema-traduz`) | 🤖 `claude -p` |
+| 5 | Create the PT guide and EN/ES translations | `novo-guia.py mostre-em-video --monta` / `--idiomas` (`arckhe-traduz`) | 🤖 `claude -p` |
 | 6 | Check readiness and run an independent review | `pronto-para-revisar.py`, reviewer via `claude -p` | 🤖 `claude -p` |
 | 7 | Publish | `git push` → GitHub Pages (Actions) | 🤖 `claude -p` |
 | 8 | Add the video to the guide | `guia_videos.py vincular <url> mostre-em-video --tipo explicativo` | 🤖 / ⚙️ Timer |
@@ -103,4 +103,4 @@ Build from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md).
 
 ---
 
-INEMA.CLUB · free and open content · https://inema.club
+ARCKHÉ AI · free and open content · https://arckhe

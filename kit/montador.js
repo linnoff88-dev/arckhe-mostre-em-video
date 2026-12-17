@@ -1,4 +1,4 @@
-// Montador do "pedido com limite" — INEMA · mostre-em-video
+// Montador do "pedido com limite" — ARCKHÉ AI · mostre-em-video
 // Três partes: o que eu quero pronto, onde a IA não pode mexer, quando ela tem que parar e me chamar.
 // Funciona no navegador (window.Montador) e no Node (module.exports), sem internet e sem API.
 
